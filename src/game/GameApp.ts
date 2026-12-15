@@ -37,17 +37,24 @@ export class GameApp {
   }
 
   async init(): Promise<void> {
+    // NOTE: no Pixi `resizeTo` — in this Pixi version it sets the canvas CSS
+    // size to backing-store pixels (CSS × resolution), so on a 150% display
+    // the canvas overflows the window by exactly that factor. We size the
+    // canvas ourselves in fitCanvas() and force its CSS size to match the
+    // host box; the backing store still gets the full resolution.
     await this.pixi.init({
       antialias: true,
       background: 0x0b0805,
       resolution: Math.min(window.devicePixelRatio || 1, 2),
-      resizeTo: this.host,
       autoStart: true,
     });
     this.host.appendChild(this.pixi.canvas);
     this.pixi.stage.addChild(this.root);
 
     window.addEventListener('resize', this.onResize);
+    // Pane resizes inside the IDE don't always fire window resize.
+    this.resizeObserver = new ResizeObserver(() => this.layout());
+    this.resizeObserver.observe(this.host);
     window.addEventListener('pointerdown', this.onFirstGesture);
     window.addEventListener('keydown', this.onKeyDown);
     this.layout();
@@ -81,9 +88,32 @@ export class GameApp {
     this.layout();
   };
 
-  private layout(): void {
+  private resizeObserver: ResizeObserver | null = null;
+  private canvasW = 0;
+  private canvasH = 0;
+
+  /**
+   * Size the renderer backing store AND its CSS box to the host element.
+   * renderer.resize() alone leaves the CSS size at backing pixels under
+   * devicePixelRatio > 1, which overflows the window; the last two lines
+   * pin the displayed size to the host box.
+   */
+  private fitCanvas(): { w: number; h: number } {
     const w = this.host.clientWidth || window.innerWidth;
     const h = this.host.clientHeight || window.innerHeight;
+    if (w > 0 && h > 0 && (w !== this.canvasW || h !== this.canvasH)) {
+      this.canvasW = w;
+      this.canvasH = h;
+      this.pixi.renderer.resize(w, h);
+      const canvas = this.pixi.canvas;
+      canvas.style.width = `${w}px`;
+      canvas.style.height = `${h}px`;
+    }
+    return { w, h };
+  }
+
+  private layout(): void {
+    const { w, h } = this.fitCanvas();
     this.viewport.resize(w, h);
     this.root.scale.set(this.viewport.scale);
     this.root.position.set(this.viewport.offsetX, this.viewport.offsetY);
@@ -166,6 +196,7 @@ export class GameApp {
   };
 
   destroy(): void {
+    this.resizeObserver?.disconnect();
     window.removeEventListener('resize', this.onResize);
     window.removeEventListener('pointerdown', this.onFirstGesture);
     window.removeEventListener('keydown', this.onKeyDown);
