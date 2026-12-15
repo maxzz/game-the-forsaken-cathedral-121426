@@ -1,0 +1,340 @@
+{
+  "frames": {
+    "knight_attack_00": {
+      "frame": {
+        "x": 32,
+        "y": 26,
+        "w": 447,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 447,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 447,
+        "h": 452
+      }
+    },
+    "knight_attack_01": {
+      "frame": {
+        "x": 545,
+        "y": 26,
+        "w": 445,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 445,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 445,
+        "h": 452
+      }
+    },
+    "knight_attack_02": {
+      "frame": {
+        "x": 1109,
+        "y": 26,
+        "w": 341,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 452
+      }
+    },
+    "knight_attack_03": {
+      "frame": {
+        "x": 1633,
+        "y": 26,
+        "w": 317,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 317,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 317,
+        "h": 452
+      }
+    },
+    "knight_attack_04": {
+      "frame": {
+        "x": 93,
+        "y": 538,
+        "w": 325,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 325,
+        "h": 452
+      }
+    },
+    "knight_attack_05": {
+      "frame": {
+        "x": 605,
+        "y": 538,
+        "w": 325,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 325,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 325,
+        "h": 452
+      }
+    },
+    "knight_attack_06": {
+      "frame": {
+        "x": 1037,
+        "y": 552,
+        "w": 486,
+        "h": 438
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 438
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 438
+      }
+    },
+    "knight_attack_07": {
+      "frame": {
+        "x": 1549,
+        "y": 601,
+        "w": 486,
+        "h": 389
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 389
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 389
+      }
+    },
+    "knight_attack_08": {
+      "frame": {
+        "x": 13,
+        "y": 1119,
+        "w": 486,
+        "h": 383
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 383
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 383
+      }
+    },
+    "knight_attack_09": {
+      "frame": {
+        "x": 525,
+        "y": 1121,
+        "w": 486,
+        "h": 381
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 381
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 381
+      }
+    },
+    "knight_attack_10": {
+      "frame": {
+        "x": 1037,
+        "y": 1125,
+        "w": 486,
+        "h": 377
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 377
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 377
+      }
+    },
+    "knight_attack_11": {
+      "frame": {
+        "x": 1549,
+        "y": 1100,
+        "w": 486,
+        "h": 402
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 402
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 402
+      }
+    },
+    "knight_attack_12": {
+      "frame": {
+        "x": 13,
+        "y": 1572,
+        "w": 486,
+        "h": 442
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 442
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 442
+      }
+    },
+    "knight_attack_13": {
+      "frame": {
+        "x": 542,
+        "y": 1562,
+        "w": 452,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 452,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 452,
+        "h": 452
+      }
+    },
+    "knight_attack_14": {
+      "frame": {
+        "x": 1059,
+        "y": 1562,
+        "w": 442,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 442,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 442,
+        "h": 452
+      }
+    },
+    "knight_attack_15": {
+      "frame": {
+        "x": 1566,
+        "y": 1562,
+        "w": 452,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 452,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 452,
+        "h": 452
+      }
+    }
+  },
+  "meta": {
+    "app": "slice_sprites.py",
+    "image": "knight_attack_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1",
+    "grid": {
+      "cols": 4,
+      "rows": 4,
+      "cell": 512,
+      "groundY": 478
+    }
+  }
+}

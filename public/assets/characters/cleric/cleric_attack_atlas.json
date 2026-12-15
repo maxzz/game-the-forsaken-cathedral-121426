@@ -1,0 +1,340 @@
+{
+  "frames": {
+    "cleric_attack_00": {
+      "frame": {
+        "x": 53,
+        "y": 26,
+        "w": 406,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 406,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 406,
+        "h": 452
+      }
+    },
+    "cleric_attack_01": {
+      "frame": {
+        "x": 568,
+        "y": 26,
+        "w": 399,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 399,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 399,
+        "h": 452
+      }
+    },
+    "cleric_attack_02": {
+      "frame": {
+        "x": 1063,
+        "y": 26,
+        "w": 433,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 433,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 433,
+        "h": 452
+      }
+    },
+    "cleric_attack_03": {
+      "frame": {
+        "x": 1570,
+        "y": 26,
+        "w": 444,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 444,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 444,
+        "h": 452
+      }
+    },
+    "cleric_attack_04": {
+      "frame": {
+        "x": 40,
+        "y": 538,
+        "w": 431,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 431,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 431,
+        "h": 452
+      }
+    },
+    "cleric_attack_05": {
+      "frame": {
+        "x": 552,
+        "y": 538,
+        "w": 432,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 432,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 432,
+        "h": 452
+      }
+    },
+    "cleric_attack_06": {
+      "frame": {
+        "x": 1063,
+        "y": 538,
+        "w": 433,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 433,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 433,
+        "h": 452
+      }
+    },
+    "cleric_attack_07": {
+      "frame": {
+        "x": 1574,
+        "y": 538,
+        "w": 436,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 436,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 436,
+        "h": 452
+      }
+    },
+    "cleric_attack_08": {
+      "frame": {
+        "x": 35,
+        "y": 1050,
+        "w": 442,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 442,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 442,
+        "h": 452
+      }
+    },
+    "cleric_attack_09": {
+      "frame": {
+        "x": 525,
+        "y": 1064,
+        "w": 486,
+        "h": 438
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 438
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 438
+      }
+    },
+    "cleric_attack_10": {
+      "frame": {
+        "x": 1037,
+        "y": 1104,
+        "w": 486,
+        "h": 398
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 486,
+        "h": 398
+      },
+      "sourceSize": {
+        "w": 486,
+        "h": 398
+      }
+    },
+    "cleric_attack_11": {
+      "frame": {
+        "x": 1565,
+        "y": 1050,
+        "w": 454,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 454,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 454,
+        "h": 452
+      }
+    },
+    "cleric_attack_12": {
+      "frame": {
+        "x": 40,
+        "y": 1562,
+        "w": 431,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 431,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 431,
+        "h": 452
+      }
+    },
+    "cleric_attack_13": {
+      "frame": {
+        "x": 578,
+        "y": 1562,
+        "w": 379,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 379,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 379,
+        "h": 452
+      }
+    },
+    "cleric_attack_14": {
+      "frame": {
+        "x": 1089,
+        "y": 1562,
+        "w": 381,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 381,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 381,
+        "h": 452
+      }
+    },
+    "cleric_attack_15": {
+      "frame": {
+        "x": 1595,
+        "y": 1562,
+        "w": 394,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 394,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 394,
+        "h": 452
+      }
+    }
+  },
+  "meta": {
+    "app": "slice_sprites.py",
+    "image": "cleric_attack_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1",
+    "grid": {
+      "cols": 4,
+      "rows": 4,
+      "cell": 512,
+      "groundY": 478
+    }
+  }
+}

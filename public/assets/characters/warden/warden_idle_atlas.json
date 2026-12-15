@@ -1,0 +1,340 @@
+{
+  "frames": {
+    "warden_idle_00": {
+      "frame": {
+        "x": 52,
+        "y": 26,
+        "w": 407,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 407,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 407,
+        "h": 452
+      }
+    },
+    "warden_idle_01": {
+      "frame": {
+        "x": 561,
+        "y": 26,
+        "w": 413,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 413,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 413,
+        "h": 452
+      }
+    },
+    "warden_idle_02": {
+      "frame": {
+        "x": 1068,
+        "y": 26,
+        "w": 423,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 423,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 423,
+        "h": 452
+      }
+    },
+    "warden_idle_03": {
+      "frame": {
+        "x": 1570,
+        "y": 26,
+        "w": 444,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 444,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 444,
+        "h": 452
+      }
+    },
+    "warden_idle_04": {
+      "frame": {
+        "x": 33,
+        "y": 538,
+        "w": 446,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 446,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 446,
+        "h": 452
+      }
+    },
+    "warden_idle_05": {
+      "frame": {
+        "x": 542,
+        "y": 538,
+        "w": 452,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 452,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 452,
+        "h": 452
+      }
+    },
+    "warden_idle_06": {
+      "frame": {
+        "x": 1055,
+        "y": 538,
+        "w": 450,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 450,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 452
+      }
+    },
+    "warden_idle_07": {
+      "frame": {
+        "x": 1564,
+        "y": 538,
+        "w": 456,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 456,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 456,
+        "h": 452
+      }
+    },
+    "warden_idle_08": {
+      "frame": {
+        "x": 31,
+        "y": 1050,
+        "w": 450,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 450,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 452
+      }
+    },
+    "warden_idle_09": {
+      "frame": {
+        "x": 550,
+        "y": 1050,
+        "w": 435,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 435,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 435,
+        "h": 452
+      }
+    },
+    "warden_idle_10": {
+      "frame": {
+        "x": 1064,
+        "y": 1050,
+        "w": 431,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 431,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 431,
+        "h": 452
+      }
+    },
+    "warden_idle_11": {
+      "frame": {
+        "x": 1581,
+        "y": 1050,
+        "w": 421,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 421,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 421,
+        "h": 452
+      }
+    },
+    "warden_idle_12": {
+      "frame": {
+        "x": 55,
+        "y": 1562,
+        "w": 401,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 401,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 401,
+        "h": 452
+      }
+    },
+    "warden_idle_13": {
+      "frame": {
+        "x": 562,
+        "y": 1562,
+        "w": 412,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 412,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 412,
+        "h": 452
+      }
+    },
+    "warden_idle_14": {
+      "frame": {
+        "x": 1073,
+        "y": 1562,
+        "w": 414,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 414,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 414,
+        "h": 452
+      }
+    },
+    "warden_idle_15": {
+      "frame": {
+        "x": 1584,
+        "y": 1562,
+        "w": 415,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 415,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 415,
+        "h": 452
+      }
+    }
+  },
+  "meta": {
+    "app": "slice_sprites.py",
+    "image": "warden_idle_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1",
+    "grid": {
+      "cols": 4,
+      "rows": 4,
+      "cell": 512,
+      "groundY": 478
+    }
+  }
+}

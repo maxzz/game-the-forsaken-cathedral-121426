@@ -1,0 +1,340 @@
+{
+  "frames": {
+    "arcanist_idle_00": {
+      "frame": {
+        "x": 115,
+        "y": 26,
+        "w": 281,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 281,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 281,
+        "h": 452
+      }
+    },
+    "arcanist_idle_01": {
+      "frame": {
+        "x": 621,
+        "y": 26,
+        "w": 294,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 294,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 452
+      }
+    },
+    "arcanist_idle_02": {
+      "frame": {
+        "x": 1129,
+        "y": 26,
+        "w": 302,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 302,
+        "h": 452
+      }
+    },
+    "arcanist_idle_03": {
+      "frame": {
+        "x": 1638,
+        "y": 26,
+        "w": 308,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 308,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 308,
+        "h": 452
+      }
+    },
+    "arcanist_idle_04": {
+      "frame": {
+        "x": 100,
+        "y": 538,
+        "w": 311,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 311,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 311,
+        "h": 452
+      }
+    },
+    "arcanist_idle_05": {
+      "frame": {
+        "x": 612,
+        "y": 538,
+        "w": 311,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 311,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 311,
+        "h": 452
+      }
+    },
+    "arcanist_idle_06": {
+      "frame": {
+        "x": 1129,
+        "y": 538,
+        "w": 301,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 452
+      }
+    },
+    "arcanist_idle_07": {
+      "frame": {
+        "x": 1645,
+        "y": 538,
+        "w": 293,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 293,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 293,
+        "h": 452
+      }
+    },
+    "arcanist_idle_08": {
+      "frame": {
+        "x": 116,
+        "y": 1050,
+        "w": 280,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 280,
+        "h": 452
+      }
+    },
+    "arcanist_idle_09": {
+      "frame": {
+        "x": 626,
+        "y": 1050,
+        "w": 283,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 283,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 283,
+        "h": 452
+      }
+    },
+    "arcanist_idle_10": {
+      "frame": {
+        "x": 1135,
+        "y": 1050,
+        "w": 289,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 452
+      }
+    },
+    "arcanist_idle_11": {
+      "frame": {
+        "x": 1643,
+        "y": 1050,
+        "w": 298,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 298,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 298,
+        "h": 452
+      }
+    },
+    "arcanist_idle_12": {
+      "frame": {
+        "x": 103,
+        "y": 1562,
+        "w": 306,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 306,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 306,
+        "h": 452
+      }
+    },
+    "arcanist_idle_13": {
+      "frame": {
+        "x": 614,
+        "y": 1562,
+        "w": 308,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 308,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 308,
+        "h": 452
+      }
+    },
+    "arcanist_idle_14": {
+      "frame": {
+        "x": 1125,
+        "y": 1562,
+        "w": 310,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 310,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 310,
+        "h": 452
+      }
+    },
+    "arcanist_idle_15": {
+      "frame": {
+        "x": 1645,
+        "y": 1562,
+        "w": 294,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 294,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 294,
+        "h": 452
+      }
+    }
+  },
+  "meta": {
+    "app": "slice_sprites.py",
+    "image": "arcanist_idle_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1",
+    "grid": {
+      "cols": 4,
+      "rows": 4,
+      "cell": 512,
+      "groundY": 478
+    }
+  }
+}

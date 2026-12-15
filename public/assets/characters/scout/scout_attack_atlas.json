@@ -1,0 +1,340 @@
+{
+  "frames": {
+    "scout_attack_00": {
+      "frame": {
+        "x": 97,
+        "y": 26,
+        "w": 317,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 317,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 317,
+        "h": 452
+      }
+    },
+    "scout_attack_01": {
+      "frame": {
+        "x": 583,
+        "y": 26,
+        "w": 369,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 369,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 369,
+        "h": 452
+      }
+    },
+    "scout_attack_02": {
+      "frame": {
+        "x": 1085,
+        "y": 26,
+        "w": 390,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 390,
+        "h": 452
+      }
+    },
+    "scout_attack_03": {
+      "frame": {
+        "x": 1595,
+        "y": 26,
+        "w": 394,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 394,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 394,
+        "h": 452
+      }
+    },
+    "scout_attack_04": {
+      "frame": {
+        "x": 61,
+        "y": 538,
+        "w": 390,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 390,
+        "h": 452
+      }
+    },
+    "scout_attack_05": {
+      "frame": {
+        "x": 570,
+        "y": 538,
+        "w": 396,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 396,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 396,
+        "h": 452
+      }
+    },
+    "scout_attack_06": {
+      "frame": {
+        "x": 1078,
+        "y": 538,
+        "w": 404,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 404,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 404,
+        "h": 452
+      }
+    },
+    "scout_attack_07": {
+      "frame": {
+        "x": 1589,
+        "y": 538,
+        "w": 405,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 405,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 405,
+        "h": 452
+      }
+    },
+    "scout_attack_08": {
+      "frame": {
+        "x": 43,
+        "y": 1050,
+        "w": 425,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 425,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 425,
+        "h": 452
+      }
+    },
+    "scout_attack_09": {
+      "frame": {
+        "x": 576,
+        "y": 1050,
+        "w": 384,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 452
+      }
+    },
+    "scout_attack_10": {
+      "frame": {
+        "x": 1092,
+        "y": 1050,
+        "w": 376,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 376,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 376,
+        "h": 452
+      }
+    },
+    "scout_attack_11": {
+      "frame": {
+        "x": 1609,
+        "y": 1050,
+        "w": 365,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 365,
+        "h": 452
+      }
+    },
+    "scout_attack_12": {
+      "frame": {
+        "x": 69,
+        "y": 1562,
+        "w": 374,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 374,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 374,
+        "h": 452
+      }
+    },
+    "scout_attack_13": {
+      "frame": {
+        "x": 589,
+        "y": 1562,
+        "w": 357,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 357,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 357,
+        "h": 452
+      }
+    },
+    "scout_attack_14": {
+      "frame": {
+        "x": 1117,
+        "y": 1562,
+        "w": 326,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 326,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 326,
+        "h": 452
+      }
+    },
+    "scout_attack_15": {
+      "frame": {
+        "x": 1635,
+        "y": 1562,
+        "w": 314,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 314,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 314,
+        "h": 452
+      }
+    }
+  },
+  "meta": {
+    "app": "slice_sprites.py",
+    "image": "scout_attack_atlas.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1",
+    "grid": {
+      "cols": 4,
+      "rows": 4,
+      "cell": 512,
+      "groundY": 478
+    }
+  }
+}
